@@ -1,0 +1,11 @@
+
+# Compiled Java files
+*.class
+
+# VS Code settings
+.vscode/
+
+# Keep MySQL Connector
+!lib/*.jar
+# Private database credentials
+db.properties
